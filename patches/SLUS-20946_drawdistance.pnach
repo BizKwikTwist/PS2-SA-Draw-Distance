@@ -1,0 +1,74 @@
+gametitle=Grand Theft Auto - San Andreas (USA) (v3.00) [SLUS-20946]
+// Turn on only ONE section. Reboot the game after switching.
+
+[Draw distance x1.25]
+author=BizKwikTwist + Claude
+description=Far clip and LOD distance x1.25. Fog keeps the game's normal thickness (fog start moves back by the same distance as the far clip). Reboot after turning off.
+patch=1,EE,00246800,word,00000000
+patch=1,EE,00246804,word,00000000
+patch=1,EE,00246808,word,00000000
+patch=1,EE,0024680C,word,3C013FA0
+patch=1,EE,00246810,word,44810800
+patch=1,EE,00246814,word,3C010070
+patch=1,EE,00246818,word,C42C7390
+patch=1,EE,0024681C,word,8F84120C
+patch=1,EE,00246820,word,0C0CF766
+patch=1,EE,00246824,word,46016302
+patch=1,EE,00246828,word,8F82120C
+patch=1,EE,0024682C,word,C4420084
+patch=1,EE,00246830,word,3C010070
+patch=1,EE,00246834,word,C4237390
+patch=1,EE,00246838,word,46031081
+patch=1,EE,0024683C,word,C4207394
+patch=1,EE,00246840,word,46020000
+patch=1,EE,00246844,word,1000001A
+patch=1,EE,00246848,word,E4400088
+patch=1,EE,00666D1C,word,3FA00000
+
+[Draw distance x1.5]
+author=BizKwikTwist + Claude
+description=Far clip and LOD distance x1.5. Fog keeps the game's normal thickness (fog start moves back by the same distance as the far clip). Reboot after turning off.
+patch=1,EE,00246800,word,00000000
+patch=1,EE,00246804,word,00000000
+patch=1,EE,00246808,word,00000000
+patch=1,EE,0024680C,word,3C013FC0
+patch=1,EE,00246810,word,44810800
+patch=1,EE,00246814,word,3C010070
+patch=1,EE,00246818,word,C42C7390
+patch=1,EE,0024681C,word,8F84120C
+patch=1,EE,00246820,word,0C0CF766
+patch=1,EE,00246824,word,46016302
+patch=1,EE,00246828,word,8F82120C
+patch=1,EE,0024682C,word,C4420084
+patch=1,EE,00246830,word,3C010070
+patch=1,EE,00246834,word,C4237390
+patch=1,EE,00246838,word,46031081
+patch=1,EE,0024683C,word,C4207394
+patch=1,EE,00246840,word,46020000
+patch=1,EE,00246844,word,1000001A
+patch=1,EE,00246848,word,E4400088
+patch=1,EE,00666D1C,word,3FC00000
+
+[Draw distance x1.75]
+author=BizKwikTwist + Claude
+description=Far clip and LOD distance x1.75. Fog keeps the game's normal thickness (fog start moves back by the same distance as the far clip). Reboot after turning off.
+patch=1,EE,00246800,word,00000000
+patch=1,EE,00246804,word,00000000
+patch=1,EE,00246808,word,00000000
+patch=1,EE,0024680C,word,3C013FE0
+patch=1,EE,00246810,word,44810800
+patch=1,EE,00246814,word,3C010070
+patch=1,EE,00246818,word,C42C7390
+patch=1,EE,0024681C,word,8F84120C
+patch=1,EE,00246820,word,0C0CF766
+patch=1,EE,00246824,word,46016302
+patch=1,EE,00246828,word,8F82120C
+patch=1,EE,0024682C,word,C4420084
+patch=1,EE,00246830,word,3C010070
+patch=1,EE,00246834,word,C4237390
+patch=1,EE,00246838,word,46031081
+patch=1,EE,0024683C,word,C4207394
+patch=1,EE,00246840,word,46020000
+patch=1,EE,00246844,word,1000001A
+patch=1,EE,00246848,word,E4400088
+patch=1,EE,00666D1C,word,3FE00000
